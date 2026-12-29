@@ -69,6 +69,6 @@ Sound/Particle/Custom Keyframes| |x|x| | | |x|x
 - ³ Only exports item display settings json (to control how items look in guis and hand)
 - ⁴ Models that don't support unlimited cube sizes are restricted to only integers for cube sizes i.e. 0 1 2 etc.
 - ⁵ Limited to multiples of 22.5° before 1.21.6
-- ⁶ Optifine entities support expression based animations. Requires the [CEM Template Loader Plugin](https://www.blockbench.net/plugins/cem_template_loader) to be able to edit and preview inside Blockbench. [Documentation](https://www.wynem.com/?cem_animation_doc)
+- ⁶ Optifine entities support expression based animations. Requires the [CEM Template Loader Plugin](https://www.blockbench.net/plugins/cem_template_loader) to be able to edit and preview inside Blockbench. [Documentation](https://ewanhowell.com/cem/animation/)
 
 </template>
